@@ -5,7 +5,7 @@ def obter_numeros():
             num2 = float(input("Digite o segundo número: "))
             return num1, num2
         except ValueError:
-            print("Entrada inválida. Por favor, digite números válidos.")
+            print("Erro, impossibilidade de continuar...")
 
 while True:
     print("\n--- CALCULADORA --- ")
@@ -18,7 +18,7 @@ while True:
     opcao = input("Escolha uma opção (0-4): ")
     
     if opcao == '0':
-        print("Saindo da calculadora. Até mais!")
+        print("Saindo da calculadora! ")
         break
     elif opcao == '1':
         n1, n2 = obter_numeros()
@@ -32,7 +32,7 @@ while True:
     elif opcao == '4':
         n1, n2 = obter_numeros()
         if n2 == 0:
-            print("Erro: Não é possível dividir por zero!")
+            print("--ERRO--")
         else:
             print(f"Resultado: {n1} / {n2} = {n1 / n2}")
     else:
